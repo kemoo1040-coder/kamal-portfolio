@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Kamal Mohamed — Content Creator, Video Editor and Mobile Videographer in Cairo. Commercial production, creator content and post-production.">
+<title>Kamal Mohamed — Content Creator & Video Producer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Cairo:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f8f8f6;--paper:#fff;--ink:#151515;--muted:#6b6b68;--line:#e8e8e4;--accent:#fff;--dark:#151515;--radius:26px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:100px}
+body{background:var(--bg);color:var(--ink);font:400 15px/1.65 Manrope,Cairo,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.w{width:min(1180px,calc(100% - 40px));margin-inline:auto}
+nav{position:sticky;top:12px;z-index:20;display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding:10px 12px 10px 24px;background:#ffffffed;border:1px solid var(--line);border-radius:99px;backdrop-filter:blur(14px)}
+.brand{font-weight:800;letter-spacing:-.04em;font-size:1.05rem}.brand span{color:#151515}
+.navlinks{display:flex;align-items:center;gap:25px;font-size:.88rem;font-weight:700}
+.navlinks a:not(.btn):hover{opacity:.55}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 21px;border-radius:99px;background:var(--dark);color:white;font-weight:800;font-size:.88rem;transition:transform .2s,opacity .2s}
+.btn:hover{transform:translateY(-2px);opacity:.88}.btn.light{background:white;color:var(--ink);border:1px solid var(--line)}
+.eyebrow{font-size:.75rem;text-transform:uppercase;letter-spacing:.16em;font-weight:800;color:var(--muted)}
+h1,h2,h3{line-height:1.08;letter-spacing:-.055em}
+h1{font-size:clamp(3rem,7vw,6.5rem);font-weight:800;max-width:780px}
+h2{font-size:clamp(2.15rem,4.5vw,3.7rem);font-weight:800;margin:9px 0 15px}
+h3{font-size:1.3rem;font-weight:800}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;gap:54px;align-items:center;padding-top:82px;padding-bottom:72px}
+.hero-copy>p{max-width:630px;color:var(--muted);font-size:1.04rem;margin:24px 0 27px}
+.hero-actions{display:flex;gap:11px;flex-wrap:wrap}
+.hero-image{position:relative}
+.hero-image img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:32px;background:#e7e7e2}
+.image-tag{position:absolute;left:-18px;bottom:22px;background:var(--paper);border:1px solid var(--line);padding:12px 17px;border-radius:16px;font-size:.78rem;font-weight:800;box-shadow:0 10px 30px #0000000b}
+.socialline{display:flex;gap:16px;flex-wrap:wrap;margin-top:27px;color:var(--muted);font-size:.82rem;font-weight:700}
+.socialline a:hover{color:var(--ink)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:25px}
+.stat{background:var(--paper);border:1px solid var(--line);padding:20px 22px;border-radius:20px}
+.stat strong{font-size:clamp(1.8rem,4vw,2.7rem);letter-spacing:-.06em;line-height:1.1;display:block}
+.stat span{font-size:.78rem;color:var(--muted);font-weight:700}
+section{padding:76px 0}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px;margin-bottom:30px}
+.section-head p{max-width:490px;color:var(--muted)}
+.work-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.project{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:11px;overflow:hidden}
+.project.wide{grid-column:1/-1}
+.project-media{display:flex;gap:7px;height:330px;overflow:hidden;border-radius:18px;background:#eee}
+.project-media img{flex:1;min-width:0;width:0;height:100%;object-fit:cover}
+.project.single .project-media img{width:100%}
+.project.film .project-media{height:auto;aspect-ratio:16/6}
+.project.film .project-media img{width:100%;object-fit:cover}
+.project-info{padding:18px 10px 10px}
+.project-info small{color:var(--muted);font-size:.72rem;text-transform:uppercase;letter-spacing:.09em;font-weight:800}
+.project-info h3{margin:5px 0 7px;font-size:1.5rem}
+.project-info p{color:var(--muted);max-width:720px;font-size:.9rem}
+.tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:13px}
+.tags span{font-size:.68rem;font-weight:800;padding:5px 9px;border-radius:99px;background:#f1f1ed}
+.creator-section{background:var(--dark);color:white;border-radius:34px;padding:54px 34px;margin-top:12px}
+.creator-section .eyebrow,.creator-section .section-head p{color:#b7b7b2}
+.creator-section .section-head{align-items:end}
+.creator-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+.creator-card{display:flex;flex-direction:column;min-height:215px;padding:20px;background:#222;border:1px solid #ffffff1c;border-radius:21px;transition:transform .2s,border-color .2s}
+.creator-card:hover{transform:translateY(-4px);border-color:#ffffff65}
+.creator-top{display:flex;justify-content:space-between;align-items:center;gap:10px;color:#c4c4bd;font-size:.72rem;font-weight:800}
+.creator-metric{font-size:2rem;font-weight:800;letter-spacing:-.06em;margin:22px 0 2px}
+.creator-card h3{font-size:1.05rem;letter-spacing:-.03em}
+.creator-card p{color:#b7b7b2;font-size:.8rem;margin-top:7px}
+.creator-card .watch{margin-top:auto;padding-top:18px;color:var(--accent);font-weight:800;font-size:.78rem}
+.creator-note{color:#b7b7b2;font-size:.8rem;margin-top:20px}
+.capabilities{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.capability{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:22px}
+.capability .number{font-size:.72rem;color:var(--muted);font-weight:800;letter-spacing:.12em}
+.capability h3{margin:14px 0 7px}
+.capability p{font-size:.83rem;color:var(--muted)}
+.approach{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
+.approach-intro p{color:var(--muted);max-width:360px}
+.steps{border-top:1px solid var(--line)}
+.step{display:grid;grid-template-columns:55px 1fr;gap:14px;padding:20px 0;border-bottom:1px solid var(--line)}
+.step b{font-size:.8rem;color:#151515}
+.step h3{font-size:1.1rem;margin-bottom:4px}
+.step p{color:var(--muted);font-size:.85rem}
+.about-box{display:grid;grid-template-columns:1fr 1fr;gap:35px;background:#efefe9;border-radius:30px;padding:38px}
+.about-box p{color:#555650}
+.tool-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.tool-list span{padding:7px 11px;border:1px solid #d9d9d1;border-radius:99px;font-size:.73rem;font-weight:800}
+footer{margin:78px auto 18px;padding:60px 30px;text-align:center;background:var(--dark);color:white;border-radius:32px}
+footer h2{max-width:700px;margin:10px auto 15px}
+footer p{color:#b7b7b2;max-width:600px;margin:0 auto 24px}
+.footerlinks{display:flex;justify-content:center;gap:17px;flex-wrap:wrap;margin-top:28px;font-size:.82rem;font-weight:700}
+footer .btn{background:var(--accent);color:var(--ink)}
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .65s,transform .65s}
+.js .reveal.visible{opacity:1;transform:none}
+@media(max-width:800px){
+ .hero{grid-template-columns:1fr;gap:30px;padding-top:58px}.hero-image{max-width:470px}
+ .hero-image img{aspect-ratio:5/4}.image-tag{left:12px}
+ .navlinks{gap:14px}.navlinks a:not(.btn){display:none}
+ .creator-grid{grid-template-columns:repeat(2,1fr)}
+ .approach{grid-template-columns:1fr;gap:25px}
+ .about-box{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+ .w{width:calc(100% - 28px)}
+ nav{padding-left:17px}.brand{font-size:.92rem}
+ .hero{padding-top:48px;padding-bottom:42px}
+ h1{font-size:clamp(2.8rem,13vw,4.2rem)}
+ section{padding:55px 0}
+ .stats{gap:7px}.stat{padding:14px 11px}.stat span{font-size:.65rem}.stat strong{font-size:1.65rem}
+ .section-head{display:block}.section-head p{margin-top:10px}
+ .work-grid{grid-template-columns:1fr}.project.wide{grid-column:auto}
+ .project-media{height:250px}.project.film .project-media{aspect-ratio:16/8}
+ .creator-section{padding:35px 16px;border-radius:25px}
+ .creator-grid{grid-template-columns:1fr}
+ .creator-card{min-height:190px}
+ .capabilities{grid-template-columns:1fr 1fr}
+ .capability{padding:16px}.capability h3{font-size:1rem}
+ .about-box{padding:25px 20px}
+ footer{padding:45px 20px;border-radius:25px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .reveal{transition:none}}
+
+/* stats */
+.stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(7px,1.5vw,14px)}
+.stat{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:clamp(14px,2.5vw,26px) 6px}
+.stat strong{font-size:clamp(1.5rem,6.5vw,3rem);line-height:1.15;white-space:nowrap;font-variant-numeric:tabular-nums;direction:ltr}
+.stat>span{font-size:clamp(.65rem,1.8vw,.82rem);line-height:1.4;margin-top:4px}
+.stat strong .count{font-size:inherit;font-weight:inherit;color:inherit}
+/* images: same shape, no heavy cropping */
+.project .project-media{height:auto;justify-content:center;align-items:center;background:#f1f1ed;padding:10px}
+.project .project-media img{flex:0 1 auto;width:calc((100% - 14px)/3);max-width:280px;height:auto;aspect-ratio:9/16;border-radius:12px}
+.project .project-media.two img{width:calc((100% - 7px)/2);aspect-ratio:4/5}
+.project.film{grid-column:1/-1}
+.project.film .project-media{aspect-ratio:auto;padding:0}
+.project.film .project-media img{width:100%;max-width:none;aspect-ratio:777/266}
+.hero-image img{aspect-ratio:3/4;object-position:top}
+@media(max-width:560px){.project.film{grid-column:auto}}
+/* videos */
+img[data-video]{cursor:pointer}
+dialog{margin:auto;border:0;border-radius:18px;padding:12px;background:#151515;max-width:94vw}
+dialog video{display:block;max-width:100%;max-height:78vh}
+dialog button{margin-bottom:8px;border:0;cursor:pointer}
+</style>
+</head>
+<body>
+<nav class="w">
+ <a class="brand" href="#">Kamal Mohamed<span>.</span></a>
+ <div class="navlinks">
+  <a href="#work">Work</a><a href="#creator">Creator</a><a href="#expertise">Expertise</a><a href="#about">About</a>
+  <a class="btn" href="https://wa.me/201041268620" target="_blank" rel="noopener">Let’s talk ↗</a>
+ </div>
+</nav>
+
+<header class="w hero">
+ <div class="hero-copy">
+  <div class="eyebrow">Content Creator · Video Editor · Mobile Videographer</div>
+  <h1>Ideas into videos people keep watching.</h1>
+  <p>I’m Kamal Mohamed — I create content, shoot visuals and edit stories for brands and digital platforms. From creator-led educational reels to commercial videos, I bring the idea from concept to final cut.</p>
+  <div class="hero-actions">
+   <a class="btn" href="#work">Explore my work ↓</a>
+   <a class="btn light" href="Kamal_Mohamed_CV.pdf" download>Download CV</a>
+  </div>
+  <div class="socialline"><span>Find me on:</span><a href="https://www.tiktok.com/@kamalpov_" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/kamalpov_/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/kamal-mohamed-879451421" target="_blank" rel="noopener">LinkedIn</a></div>
+ </div>
+ <div class="hero-image">
+  <img src="assets/portrait.jpg" alt="Kamal Mohamed">
+  <div class="image-tag">@kamalpov_ · Cairo, Egypt</div>
+ </div>
+</header>
+
+<main class="w">
+ <div class="stats reveal" id="stats">
+  <div class="stat"><strong><span class="count" data-to="200">200</span>+</strong><span>Videos edited</span></div>
+  <div class="stat"><strong><span class="count" data-to="12">12</span>+</strong><span>Clients worked with</span></div>
+  <div class="stat"><strong><span class="count" data-to="190">190</span>K+</strong><span>TikTok views</span></div>
+ </div>
+
+ <section id="work">
+  <div class="section-head reveal">
+   <div><div class="eyebrow">Selected client & personal work</div><h2>Work made to make an impact.</h2></div>
+   <p>Commercial productions, product reels, event coverage and personal visual projects — created for brands, businesses and digital audiences.</p>
+  </div>
+  <div class="work-grid">
+   <article class="project wide reveal">
+    <div class="project-media"><img src="assets/binv_1.jpg" alt="B Investment real estate production"><img src="assets/binv_2.jpg" alt="B Investment presenter reel"><img src="assets/binv_3.jpg" alt="B Investment AI visual"></div>
+    <div class="project-info"><small>Real Estate · Egypt · 3 Reels</small><h3>B Investment — Real Estate Promo Campaign</h3><p>End-to-end production for a real estate brokerage: concept and script, on-site shooting, editing and AI-assisted visuals designed to turn attention into inquiries.</p><div class="tags"><span>Concept & Script</span><span>On-site Shoot</span><span>AI Visuals</span><span>Editing</span><span>Color</span></div></div>
+   </article>
+   <article class="project single reveal">
+    <div class="project-media"><img src="assets/vizmu.jpg" alt="VIZMU Studio architectural interior video"></div>
+    <div class="project-info"><small>Architecture · Riyadh, KSA</small><h3>VIZMU Studio — Spatial Rhythm</h3><p>Architectural interior showcase combining CGI sequences, cinematic visual polish and rhythm-based editing.</p><div class="tags"><span>Architecture</span><span>CGI Integration</span><span>Editing</span></div></div>
+   </article>
+   <article class="project reveal">
+    <div class="project-media"><img src="assets/fengany_1.jpg" alt="Fengany coffee machine reel"><img src="assets/fengany_2.jpg" alt="Fengany iced coffee reel"><img src="assets/fengany_3.jpg" alt="Fengany coffee packaging reel"></div>
+    <div class="project-info"><small>Product · Coffee · 3 Reels</small><h3>Fengany Egypt — Coffee & Machines</h3><p>Short-form product and beverage videos highlighting coffee machines, drinks and packaging for social platforms.</p><div class="tags"><span>Product Video</span><span>Videography</span><span>Social Reels</span></div></div>
+   </article>
+   <article class="project reveal">
+    <div class="project-media two"><img src="assets/box_1.jpg" alt="Box Production event coverage"><img src="assets/box_2.jpg" alt="PC Prime Group and Boman exhibition"></div>
+    <div class="project-info"><small>Event Coverage · Agency</small><h3>Box Production — EIEC Exhibition</h3><p>Event coverage for PC Prime Group / Boman, capturing the booth, interviews and event atmosphere in fast-paced social edits.</p><div class="tags"><span>Event Coverage</span><span>Editing</span><span>Agency Work</span></div></div>
+   </article>
+   <article class="project reveal">
+    <div class="project-media"><img src="assets/fashion_1.jpg" alt="Fashion in-store reel"><img src="assets/fashion_2.jpg" alt="Fashion lifestyle reel"></div>
+    <div class="project-info"><small>Fashion · Retail</small><h3>Fashion & Modest Apparel</h3><p>In-store and lifestyle reels combining product presentation, visual storytelling and branded motion overlays.</p><div class="tags"><span>Fashion</span><span>Mobile Video</span><span>Motion Overlays</span></div></div>
+   </article>
+   <article class="project single reveal">
+    <div class="project-media"><img src="assets/cinematic.jpg" alt="ماذا بعد cinematic personal film"></div>
+    <div class="project-info"><small>Personal Film · 16:9</small><h3>“ماذا بعد” — Cinematic Visual Exploration</h3><p>A personal visual project exploring lighting, camera movement, Arabic title composition and cinematic color grading.</p><div class="tags"><span>Personal Project</span><span>Cinematography</span><span>Color Grading</span></div></div>
+   </article>
+  </div>
+  <p style="color:var(--muted);margin-top:20px;font-size:.86rem">Also: long-form editing for two YouTube creators (40K+ subscribers each) and social reels for Eugenie Café.</p>
+ </section>
+
+ <section id="creator" class="creator-section reveal">
+  <div class="section-head">
+   <div><div class="eyebrow">Personal brand · @kamalpov_</div><h2>Creating content, not just editing it.</h2></div>
+   <p>I share practical content around DaVinci Resolve, VFX, sound design and iPhone filmmaking — building an audience while helping people learn and discover my work.</p>
+  </div>
+  <div class="creator-grid">
+   <a class="creator-card" href="https://www.tiktok.com/@kamalpov_/video/7668761391553121543" target="_blank" rel="noopener">
+    <div class="creator-top"><span>TIKTOK · PINNED</span><span>↗</span></div><div class="creator-metric">144.1K</div><h3>Creator Intro — “This is the beginning”</h3><p>Personal introduction and the story behind the creator brand.</p><span class="watch">Watch on TikTok →</span>
+   </a>
+   <a class="creator-card" href="https://www.tiktok.com/@kamalpov_/video/7671375660513873170" target="_blank" rel="noopener">
+    <div class="creator-top"><span>TIKTOK · AUG 2026</span><span>↗</span></div><div class="creator-metric">10.1K</div><h3>Creator Q&A & Filmmaking Experience</h3><p>Sharing experience, answering questions and connecting with the audience.</p><span class="watch">Watch on TikTok →</span>
+   </a>
+   <a class="creator-card" href="https://www.tiktok.com/@kamalpov_/video/7670239717572594952" target="_blank" rel="noopener">
+    <div class="creator-top"><span>TIKTOK · AUG 2026</span><span>↗</span></div><div class="creator-metric">9,270</div><h3>iPhone Cinematic Shoot</h3><p>A practical mobile-filmmaking collaboration and shooting example.</p><span class="watch">Watch on TikTok →</span>
+   </a>
+   <a class="creator-card" href="https://www.tiktok.com/@kamalpov_/video/7675427711115988232" target="_blank" rel="noopener">
+    <div class="creator-top"><span>TIKTOK · AUG 2026</span><span>↗</span></div><div class="creator-metric">5,956</div><h3>Invisibility Effect in DaVinci Resolve</h3><p>A step-by-step VFX tutorial showing a creative editing technique.</p><span class="watch">Watch on TikTok →</span>
+   </a>
+   <a class="creator-card" href="https://www.tiktok.com/@kamalpov_/video/7679143561476050194" target="_blank" rel="noopener">
+    <div class="creator-top"><span>TIKTOK · AUG 2026</span><span>↗</span></div><div class="creator-metric">3,613</div><h3>Color Isolation Strobe — Magic Mask</h3><p>A DaVinci Resolve masking and color-isolation tutorial.</p><span class="watch">Watch on TikTok →</span>
+   </a>
+   <a class="creator-card" href="https://www.instagram.com/kamalpov_/reel/DfFenKnNaxE/" target="_blank" rel="noopener">
+    <div class="creator-top"><span>INSTAGRAM · OCT 2026</span><span>↗</span></div><div class="creator-metric">374</div><h3>3 DaVinci Resolve Workflow Essentials</h3><p>Practical workflow tips for a smoother editing process.</p><span class="watch">Watch on Instagram →</span>
+   </a>
+  </div>
+  <p class="creator-note">Performance figures are based on the portfolio’s previously listed post insights and may change over time.</p>
+ </section>
+
+ <section id="expertise">
+  <div class="section-head reveal"><div><div class="eyebrow">Skills & expertise</div><h2>From the first idea to the final frame.</h2></div><p>A practical mix of creative and technical skills supporting the work shown above. These are capabilities, not separate projects or claims of additional case studies.</p></div>
+  <div class="capabilities">
+   <article class="capability reveal"><span class="number">01 / CONTENT</span><h3>Content Creation</h3><p>Ideas, hooks, short-form formats, educational content and platform-aware storytelling.</p></article>
+   <article class="capability reveal"><span class="number">02 / CAMERA</span><h3>Mobile Videography</h3><p>iPhone shooting, framing, camera movement, practical lighting and on-location capture.</p></article>
+   <article class="capability reveal"><span class="number">03 / EDIT</span><h3>Video Editing</h3><p>Story structure, pacing, retention-focused cuts, captions and long-form editing.</p></article>
+   <article class="capability reveal"><span class="number">04 / FINISH</span><h3>Color & Sound</h3><p>Color grading, dialogue cleanup, sound design and audio finishing.</p></article>
+   <article class="capability reveal"><span class="number">05 / VISUALS</span><h3>Motion Graphics & VFX</h3><p>Titles, motion overlays, compositing and visual effects that support the story.</p></article>
+   <article class="capability reveal"><span class="number">06 / TOOLS</span><h3>AI-assisted Production</h3><p>Using AI tools to support visual development and production when the project calls for it.</p></article>
+  </div>
+ </section>
+
+ <section class="approach" id="approach">
+  <div class="approach-intro reveal"><div class="eyebrow">My creative approach</div><h2>Every stage has a purpose.</h2><p>Whether it’s a brand reel or creator content, I think about the message, the viewer and the final platform — not just the edit.</p></div>
+  <div class="steps reveal">
+   <div class="step"><b>01</b><div><h3>Concept & Direction</h3><p>Understand the goal, shape the idea and decide what the audience needs to see or feel.</p></div></div>
+   <div class="step"><b>02</b><div><h3>Production</h3><p>Plan and capture the visuals, or organize the supplied footage into a clear story.</p></div></div>
+   <div class="step"><b>03</b><div><h3>Post-production</h3><p>Build the edit, refine color and sound, and add graphics or AI-assisted visuals where useful.</p></div></div>
+   <div class="step"><b>04</b><div><h3>Delivery</h3><p>Prepare the final content for its platform, format and intended audience.</p></div></div>
+  </div>
+ </section>
+
+ <section id="about">
+  <div class="about-box reveal">
+   <div><div class="eyebrow">About & journey</div><h2>Built through curiosity, practice and real projects.</h2></div>
+   <div><p>I’m Kamal Mohamed, a Cairo-based video editor, mobile videographer and content creator. After graduating from Ain Shams University, I focused on developing my skills in video editing, cinematography and color grading, then began delivering commercial work across Egypt and Saudi Arabia in 2025. Alongside client projects, I create educational and practical content through @kamalpov_.</p>
+    <div class="tool-list"><span>DaVinci Resolve</span><span>Adobe Premiere Pro</span><span>CapCut</span><span>Photoshop</span><span>Soundly</span><span>AI Visual Tools</span><span>iPhone Cinematography</span></div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer class="w">
+ <div class="eyebrow">Available for freelance & remote projects</div>
+ <h2>Have an idea? Let’s turn it into something worth watching.</h2>
+ <p>Available for content creation, commercial reels, mobile shooting, event coverage, monthly editing and remote YouTube projects across Egypt, the Gulf and beyond.</p>
+ <a class="btn" href="https://wa.me/201041268620" target="_blank" rel="noopener">Start a conversation ↗</a>
+ <div class="footerlinks"><a href="mailto:kamalmuhameed@outlook.com">Email</a><a href="https://www.tiktok.com/@kamalpov_" target="_blank" rel="noopener">TikTok</a><a href="https://www.instagram.com/kamalpov_/" target="_blank" rel="noopener">Instagram</a><a href="https://www.linkedin.com/in/kamal-mohamed-879451421" target="_blank" rel="noopener">LinkedIn</a><a href="Kamal_Mohamed_CV.pdf" download>Download CV</a></div>
+ <p style="margin:28px auto 0;font-size:.72rem">© 2026 Kamal Mohamed · Cairo, Egypt</p>
+</footer>
+
+<script>
+document.documentElement.classList.add("js");
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+ if(entry.isIntersecting){entry.target.classList.add("visible");observer.unobserve(entry.target)}
+}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>observer.observe(el));
+
+const stats = document.querySelector("#stats");
+const counters = stats.querySelectorAll(".count");
+const countObserver = new IntersectionObserver(entries => {
+ if (!entries[0].isIntersecting) return;
+ countObserver.disconnect();
+ if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+ const duration = 1800;
+ let startTime;
+ const animate = timestamp => {
+  if (!startTime) startTime = timestamp;
+  const progress = Math.min((timestamp - startTime) / duration, 1);
+  const eased = 1 - Math.pow(1 - progress, 3);
+  counters.forEach(counter => {
+   counter.textContent = Math.round(Number(counter.dataset.to) * eased).toLocaleString("en-US");
+  });
+  if (progress < 1) requestAnimationFrame(animate);
+ };
+ requestAnimationFrame(animate);
+ }, {threshold:.4});
+countObserver.observe(stats);
+</script>
+<dialog id="player"><button class="btn light">Close</button><video controls playsinline></video></dialog>
+<script>
+const player=document.querySelector("#player"),video=player.querySelector("video");
+document.querySelectorAll("img[data-video]").forEach(img=>{
+ img.tabIndex=0;
+ const open=()=>{video.src=img.dataset.video;player.showModal();video.play()};
+ img.onclick=open;img.onkeydown=e=>{if(e.key==="Enter")open()};
+});
+player.querySelector("button").onclick=()=>player.close();
+player.onclose=()=>video.pause();
+</script>
+</body>
+</html>

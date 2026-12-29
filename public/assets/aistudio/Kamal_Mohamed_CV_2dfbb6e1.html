@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kamal Mohamed — CV</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --ink: #14161a;
+      --body: #2c313a;
+      --muted: #5a6270;
+      --accent: #9a6b19;
+      --accent-soft: #f5efe3;
+      --rule: #d9dde4;
+      --bg: #ffffff;
+    }
+
+    html, body {
+      font-family: "Segoe UI", "Inter", -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif;
+      color: var(--body);
+      background: #e9ecf1;
+      font-size: 9.05pt;
+      line-height: 1.44;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page {
+      width: 210mm;
+      height: 297mm;
+      background: var(--bg);
+      margin: 0 auto;
+      padding: 11mm 15mm 10.5mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+
+    @media print {
+      html, body {
+        background: #ffffff;
+      }
+      .page {
+        margin: 0;
+        box-shadow: none;
+      }
+    }
+
+    @media screen {
+      .page {
+        margin: 16px auto;
+        box-shadow: 0 12px 40px rgba(15, 23, 42, 0.14);
+      }
+    }
+
+    a {
+      color: var(--ink);
+      text-decoration: none;
+      border-bottom: 0.6pt solid transparent;
+    }
+
+    a:hover {
+      border-bottom-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Header */
+    .header {
+      border-bottom: 1.6pt solid var(--ink);
+      padding-bottom: 7.5pt;
+      margin-bottom: 9.5pt;
+    }
+
+    .header-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 12pt;
+    }
+
+    .name {
+      font-size: 24pt;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: var(--ink);
+      line-height: 1.05;
+    }
+
+    .name span {
+      font-weight: 400;
+      color: #2f3640;
+    }
+
+    .role {
+      font-size: 9.4pt;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-top: 3pt;
+    }
+
+    .location-badge {
+      font-size: 8.2pt;
+      font-weight: 600;
+      color: var(--muted);
+      text-align: right;
+      line-height: 1.35;
+      white-space: nowrap;
+    }
+
+    .contact-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 3pt 9pt;
+      margin-top: 7pt;
+      font-size: 8.15pt;
+      color: var(--body);
+    }
+
+    .contact-bar .sep {
+      color: #b4bcc8;
+      font-weight: 600;
+      user-select: none;
+    }
+
+    .contact-bar a {
+      font-weight: 500;
+    }
+
+    /* Metrics strip */
+    .highlights {
+      display: flex;
+      justify-content: space-between;
+      gap: 8pt;
+      background: #f6f7f9;
+      border-left: 2.5pt solid var(--accent);
+      padding: 6.5pt 10pt;
+      margin-bottom: 10pt;
+    }
+
+    .highlight-item {
+      flex: 1;
+      text-align: center;
+      border-right: 0.6pt solid #dfe3ea;
+      padding: 0 4pt;
+    }
+
+    .highlight-item:last-child {
+      border-right: none;
+    }
+
+    .highlight-val {
+      display: block;
+      font-size: 11pt;
+      font-weight: 800;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .highlight-lbl {
+      display: block;
+      font-size: 7.2pt;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-top: 1pt;
+    }
+
+    /* Sections */
+    section {
+      margin-bottom: 9.5pt;
+    }
+
+    section:last-of-type {
+      margin-bottom: 0;
+    }
+
+    .section-title {
+      font-size: 8.6pt;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      color: var(--ink);
+      border-bottom: 0.8pt solid var(--rule);
+      padding-bottom: 2.5pt;
+      margin-bottom: 6.5pt;
+      display: flex;
+      align-items: center;
+      gap: 6pt;
+    }
+
+    .section-title::before {
+      content: "";
+      display: inline-block;
+      width: 10pt;
+      height: 1.8pt;
+      background: var(--accent);
+    }
+
+    .summary {
+      font-size: 9pt;
+      line-height: 1.46;
+      color: var(--body);
+    }
+
+    /* Experience entries */
+    .entry {
+      margin-bottom: 8pt;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 10pt;
+      margin-bottom: 1.5pt;
+    }
+
+    .entry-role {
+      font-size: 9.7pt;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .entry-org {
+      font-size: 8.8pt;
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .entry-meta {
+      font-size: 8pt;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
+      text-align: right;
+    }
+
+    ul.bullets {
+      margin: 2.5pt 0 0 13pt;
+      padding: 0;
+    }
+
+    ul.bullets li {
+      margin-bottom: 2.6pt;
+      font-size: 8.7pt;
+      line-height: 1.42;
+      padding-left: 1.5pt;
+    }
+
+    ul.bullets li:last-child {
+      margin-bottom: 0;
+    }
+
+    ul.bullets li strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+
+    /* Skills grid */
+    .skills-list {
+      display: flex;
+      flex-direction: column;
+      gap: 3.5pt;
+    }
+
+    .skill-row {
+      display: flex;
+      font-size: 8.6pt;
+      line-height: 1.42;
+      align-items: baseline;
+    }
+
+    .skill-cat {
+      width: 128pt;
+      flex-shrink: 0;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .skill-items {
+      flex: 1;
+      color: var(--body);
+    }
+
+    /* Education & Training */
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 3.5pt;
+      gap: 10pt;
+    }
+
+    .edu-row:last-child {
+      margin-bottom: 0;
+    }
+
+    .edu-title {
+      font-size: 8.85pt;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .edu-sub {
+      font-size: 8.3pt;
+      color: var(--body);
+    }
+
+    /* Portfolio footer strip */
+    .portfolio-bar {
+      margin-top: 6pt;
+      padding-top: 6pt;
+      border-top: 1pt solid var(--rule);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 7.9pt;
+      color: var(--muted);
+      gap: 8pt;
+      flex-wrap: wrap;
+    }
+
+    .portfolio-bar strong {
+      color: var(--ink);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-size: 7.6pt;
+    }
+
+    .portfolio-links {
+      display: flex;
+      gap: 10pt;
+      flex-wrap: wrap;
+    }
+
+    .portfolio-links a {
+      font-weight: 600;
+      color: var(--accent);
+      border-bottom: 0.6pt solid rgba(154, 107, 25, 0.35);
+    }
+
+    .main-content {
+      flex: 1;
+    }
+      /* fit one page */
+    .role{letter-spacing:.04em;font-size:9pt}.contact-bar{gap:3pt 6pt;font-size:7.7pt}
+    html,body{font-family:"Segoe UI",Carlito,Arial,sans-serif}
+    section{margin-bottom:7.5pt}.header{margin-bottom:8pt}.highlights{margin-bottom:8pt}.entry{margin-bottom:6pt}ul.bullets li{margin-bottom:1.6pt;line-height:1.36}
+    .portfolio-highlight{display:inline-flex;align-items:center;gap:4pt;padding:1.5pt 6pt;background:var(--accent-soft);border:0.8pt solid var(--accent);border-radius:3pt;color:var(--accent);font-weight:700;text-decoration:none}
+    .portfolio-highlight span{font-weight:600;text-decoration:underline;text-underline-offset:1.5pt}
+    .portfolio-highlight:hover{background:var(--accent);color:#fff}
+    .portfolio-links .portfolio-primary{font-weight:800;border-bottom:1.2pt solid var(--accent)}
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="main-content">
+      <!-- HEADER -->
+      <header class="header">
+        <div class="header-top">
+          <div>
+            <h1 class="name">KAMAL <span>MOHAMED</span></h1>
+            <p class="role">Video Editor &middot; Mobile Videographer &middot; Short-Form Content Creator</p>
+          </div>
+          <div class="location-badge">
+            Cairo, Egypt<br />
+            Available Remote &amp; On-Site
+          </div>
+        </div>
+        <div class="contact-bar">
+          <a href="tel:+201041268620">+20 104 126 8620</a>
+          <span class="sep">|</span>
+          <a href="mailto:kamalmuhameed@outlook.com">kamalmuhameed@outlook.com</a>
+          <span class="sep">|</span>
+          <a href="https://www.linkedin.com/in/kamal-mohamed-879451421" target="_blank">linkedin.com/in/kamal-mohamed-879451421</a>
+          <span class="sep">|</span>
+          <a class="portfolio-highlight" href="https://kemoo1040-coder.github.io" target="_blank">Portfolio &middot; <span>kemoo1040-coder.github.io</span></a>
+          <span class="sep">|</span>
+          <a href="https://www.tiktok.com/@kamalpov_" target="_blank">@kamalpov_</a>
+        </div>
+      </header>
+
+      <!-- KEY METRICS -->
+      <div class="highlights"><div class="highlight-item"><span class="highlight-val">200+</span><span class="highlight-lbl">Videos Edited</span></div><div class="highlight-item"><span class="highlight-val">12+</span><span class="highlight-lbl">Clients · EG &amp; KSA</span></div><div class="highlight-item"><span class="highlight-val">190K+</span><span class="highlight-lbl">TikTok Views</span></div><div class="highlight-item"><span class="highlight-val">3,200+</span><span class="highlight-lbl">IG &amp; TikTok Followers</span></div></div>
+
+      <!-- SUMMARY -->
+      <section>
+        <h2 class="section-title">Professional Summary</h2>
+        <p class="summary">
+          Short-form Content Creator, Mobile Videographer, and Video Editor specializing in high-retention reels, commercial promos, and brand storytelling. Experienced across the full production pipeline—from hook scripting and on-site/iPhone filming to rhythm-based editing, VFX, AI visuals, sound design, and color grading—for clients in Egypt and Saudi Arabia across real estate, architecture, coffee/hospitality, fashion, and event coverage.
+        </p>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section>
+        <h2 class="section-title">Work Experience</h2>
+
+        <article class="entry">
+          <div class="entry-header">
+            <div>
+              <span class="entry-role">Freelance Video Editor &amp; Mobile Videographer</span> &mdash;
+              <span class="entry-org">Egypt &amp; Saudi Arabia (Remote &amp; On-Site)</span>
+            </div>
+            <span class="entry-meta">Oct 2025 &ndash; Present</span>
+          </div>
+          <ul class="bullets">
+            <li><strong>VIZMU STUDIO (Architectural Design Firm &mdash; Riyadh, KSA):</strong> Edited luxury interior showcase content combining CGI integration, cinematic lighting, and rhythm-based editing tailored for high-end architectural presentation.</li>
+            <li><strong>B Investment (Real Estate Brokerage &mdash; 6th of October, Egypt):</strong> Produced end-to-end promotional reels—handling conversion-focused scripting, on-site filming, AI visual integration, captions, transitions, and color grading to drive buyer inquiries.</li>
+            <li><strong>Box Production (Advertising Agency):</strong> Produced 2 event-coverage videos for exhibition clients (PC Prime Group / Boman at EIEC), capturing booth activity, venue highlights, and social-ready pacing.</li>
+            <li><strong>Fengany Egypt &amp; Eugenie Caf&eacute; (Coffee &amp; Hospitality):</strong> Created short-form product and lifestyle reels for Instagram and TikTok showcasing specialty coffee machines, beverage preparation, and brand atmosphere.</li>
+            <li><strong>Fashion &amp; Apparel Clients:</strong> Edited vertical Reels and TikToks highlighting product styling, clear messaging, and audience-focused calls to action.</li>
+            <li><strong>YouTube Long-Form Creators:</strong> Provided consistent, pacing-focused long-form video editing for two YouTube creators, each with over 40,000 subscribers.</li>
+          </ul>
+        </article>
+
+        <article class="entry">
+          <div class="entry-header">
+            <div>
+              <span class="entry-role">Content Creator &amp; Video Editing Educator</span> &mdash;
+              <span class="entry-org">@kamalpov_ (TikTok &amp; Instagram)</span>
+            </div>
+            <span class="entry-meta">Jul 2026 &ndash; Present</span>
+          </div>
+          <ul class="bullets">
+            <li>Built a personal creator brand of <strong>3,200+ followers</strong> (2,537 TikTok &middot; 668 Instagram) and <strong>190K+ TikTok views</strong> across 15 published videos covering DaVinci Resolve workflows, VFX breakdowns, sound design, and iPhone cinematography.</li>
+            <li>Delivered strong organic engagement including <strong>144.1K views &amp; 1,664 saves</strong> on a pinned intro reel, <strong>10.1K views</strong> on a creator Q&amp;A, <strong>9.2K views</strong> on an iPhone cinematic shoot, and <strong>374 comments</strong> on a single Instagram editing-tips reel.</li>
+            <li>Converted organic educational content directly into inbound freelance client leads for editing and short-form production.</li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- CORE SKILLS -->
+      <section>
+        <h2 class="section-title">Technical &amp; Creative Skills</h2>
+        <div class="skills-list">
+          <div class="skill-row">
+            <span class="skill-cat">Editing &amp; Post-Production</span>
+            <span class="skill-items">DaVinci Resolve (Magic Mask, VFX, Color Grading, Workflow Shortcuts, Sound Design) &middot; Adobe Premiere Pro &middot; CapCut &middot; Adobe Photoshop &middot; Soundly Place It &amp; Audio Plugins</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat">Production &amp; Storytelling</span>
+            <span class="skill-items">Mobile Videography (iPhone Cinematic Shooting) &middot; On-Site Filming &amp; Event Coverage &middot; Hook &amp; Conversion Scriptwriting &middot; Rhythm-Based Editing &middot; AI Visual Integration &middot; Dynamic Captions</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat">Formats &amp; Platforms</span>
+            <span class="skill-items">Instagram Reels &middot; TikTok &middot; YouTube Shorts &middot; YouTube Long-Form &middot; Brand Promos &middot; Real Estate &amp; Hospitality Campaigns</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat">Professional &amp; Tools</span>
+            <span class="skill-items">Client Communication &middot; Time Management &middot; Creative Problem Solving &middot; Teamwork &middot; Microsoft Office</span>
+          </div>
+          <div class="skill-row">
+            <span class="skill-cat">Languages</span>
+            <span class="skill-items">Arabic (Native) &middot; English</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- EDUCATION -->
+      <section>
+        <h2 class="section-title">Education &amp; Courses</h2>
+        <div class="edu-row">
+          <div>
+            <span class="edu-title">Bachelor of Arts (B.A.) in Hebrew Language &amp; Literature</span>
+            <div class="edu-sub">Faculty of Arts, Ain Shams University &mdash; Cairo, Egypt</div>
+          </div>
+          <span class="entry-meta">2019 &ndash; 2023</span>
+        </div>
+        <div class="edu-row">
+          <div>
+            <span class="edu-title">Specialized Online Training (Udemy)</span>
+            <div class="edu-sub">Completed courses in Video Editing, Cinematography / Videography, and Color Grading</div>
+          </div>
+          <span class="entry-meta">Continuous Learning</span>
+        </div>
+      </section>
+    </div>
+
+    <!-- PORTFOLIO LINKS FOOTER -->
+    <footer class="portfolio-bar">
+      <strong>Selected Work &amp; Links</strong>
+      <div class="portfolio-links">
+        <a class="portfolio-primary" href="https://kemoo1040-coder.github.io" target="_blank">Portfolio</a>
+        <a href="https://www.canva.com/d/zR8Y0onGu-tp1v2" target="_blank">Canva Portfolio</a>
+        <a href="https://beacons.ai/kamalmohamed_" target="_blank">Beacons Hub</a>
+        <a href="https://www.tiktok.com/@kamalpov_" target="_blank">TikTok (@kamalpov_)</a>
+        <a href="https://www.instagram.com/kamalpov_/?hl=en" target="_blank">Instagram (@kamalpov_)</a>
+        <a href="https://wa.me/201041268620" target="_blank">WhatsApp</a>
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
