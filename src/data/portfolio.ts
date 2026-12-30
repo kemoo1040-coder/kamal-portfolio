@@ -1,5 +1,7 @@
 export type ProjectCategory = 'all' | 'commercial' | 'product' | 'events' | 'personal';
 
+const asset = (p: string) => `${import.meta.env.BASE_URL}${p.replace(/^\/+/, '')}`;
+
 export type PlateTheme =
   | 'hero'
   | 'binv-1'
@@ -106,9 +108,9 @@ export const PROFILE = {
   canvaUrl: 'https://www.canva.com/d/zR8Y0onGu-tp1v2',
   beaconsUrl: 'https://beacons.ai/kamalmohamed_',
   legacyPortfolioUrl: 'https://kemoo1040-coder.github.io',
-  cvFileUrl: '/assets/aistudio/Kamal_Mohamed_CV_2dfbb6e1.html',
-  heroPortraitUrl: '/assets/kamal_profile_mono_soft.png',
-  aboutReelCoverUrl: '/assets/aistudio/about_reel_1038cec7.jpg',
+  cvFileUrl: asset('assets/aistudio/Kamal_Mohamed_CV_2dfbb6e1.html'),
+  heroPortraitUrl: asset('assets/kamal_profile_mono_soft.png'),
+  aboutReelCoverUrl: asset('assets/aistudio/about_reel_1038cec7.jpg'),
   heroHeadline: 'Ideas into videos people keep watching.',
   heroCopy:
     'I’m Kamal Mohamed — I create content, shoot visuals, and edit stories for brands and digital platforms. From creator-led educational reels to commercial campaigns, I take the idea from first hook to final cut.',
@@ -153,7 +155,7 @@ export const PROJECTS: ProjectItem[] = [
         timecode: '00:00:34:12',
         caption: 'Exterior reveal, wide-to-tight architectural rhythm, and crisp typography.',
         theme: 'binv-1',
-        imageSrc: '/assets/aistudio/binv_1_4aa9f4be.jpg',
+        imageSrc: asset('assets/aistudio/binv_1_4aa9f4be.jpg'),
       },
       {
         id: 'binv-f2',
@@ -162,7 +164,7 @@ export const PROJECTS: ProjectItem[] = [
         timecode: '00:00:46:08',
         caption: 'Direct-to-camera value hook with retention cuts and dialogue cleanup.',
         theme: 'binv-2',
-        imageSrc: '/assets/aistudio/binv_2_4c8c9585.jpg',
+        imageSrc: asset('assets/aistudio/binv_2_4c8c9585.jpg'),
       },
       {
         id: 'binv-f3',
@@ -171,7 +173,7 @@ export const PROJECTS: ProjectItem[] = [
         timecode: '00:00:28:19',
         caption: 'AI-supported visual storytelling elevating the final property concept.',
         theme: 'binv-3',
-        imageSrc: '/assets/aistudio/binv_3_9ab2e6f2.jpg',
+        imageSrc: asset('assets/aistudio/binv_3_9ab2e6f2.jpg'),
       },
     ],
   },
@@ -204,7 +206,7 @@ export const PROJECTS: ProjectItem[] = [
         timecode: '00:00:41:04',
         caption: 'Balanced highlights, architectural framing, and measured pacing.',
         theme: 'vizmu',
-        imageSrc: '/assets/aistudio/vizmu_6545e72a.jpg',
+        imageSrc: asset('assets/aistudio/vizmu_6545e72a.jpg'),
       },
     ],
   },
@@ -237,7 +239,7 @@ export const PROJECTS: ProjectItem[] = [
         timecode: '00:00:26:15',
         caption: 'Precision extraction shot highlighting espresso hardware and sheen.',
         theme: 'fengany-1',
-        imageSrc: '/assets/aistudio/fengany_1_b4fcb984.jpg',
+        imageSrc: asset('assets/aistudio/fengany_1_b4fcb984.jpg'),
       },
       {
         id: 'fengany-f2',
@@ -246,7 +248,7 @@ export const PROJECTS: ProjectItem[] = [
         timecode: '00:00:22:09',
         caption: 'Fast kinetic beverage sequence with crisp ice and pour foley.',
         theme: 'fengany-2',
-        imageSrc: '/assets/aistudio/fengany_2_c250acc4.jpg',
+        imageSrc: asset('assets/aistudio/fengany_2_c250acc4.jpg'),
       },
       {
         id: 'fengany-f3',
@@ -255,7 +257,7 @@ export const PROJECTS: ProjectItem[] = [
         timecode: '00:00:19:21',
         caption: 'Clean tabletop framing introducing product line and packaging.',
         theme: 'fengany-3',
-        imageSrc: '/assets/aistudio/fengany_3_3d68ed66.jpg',
+        imageSrc: asset('assets/aistudio/fengany_3_3d68ed66.jpg'),
       },
     ],
   },
@@ -288,7 +290,7 @@ export const PROJECTS: ProjectItem[] = [
         timecode: '00:00:52:03',
         caption: 'Opening floor energy, booth signage, and dynamic crowd transitions.',
         theme: 'box-1',
-        imageSrc: '/assets/aistudio/box_1_f62dc3f6.jpg',
+        imageSrc: asset('assets/aistudio/box_1_f62dc3f6.jpg'),
       },
       {
         id: 'box-f2',
@@ -297,7 +299,7 @@ export const PROJECTS: ProjectItem[] = [
         timecode: '00:00:48:17',
         caption: 'Focused interviews and showcase moments across the exhibition stand.',
         theme: 'box-2',
-        imageSrc: '/assets/aistudio/box_2_9f05159f.jpg',
+        imageSrc: asset('assets/aistudio/box_2_9f05159f.jpg'),
       },
     ],
   },
@@ -330,7 +332,7 @@ export const PROJECTS: ProjectItem[] = [
         timecode: '00:00:29:11',
         caption: 'Clean hanger-to-wear movement with restrained typographic callouts.',
         theme: 'fashion-1',
-        imageSrc: '/assets/aistudio/fashion_1_6fc52d10.jpg',
+        imageSrc: asset('assets/aistudio/fashion_1_6fc52d10.jpg'),
       },
       {
         id: 'fashion-f2',
@@ -339,7 +341,7 @@ export const PROJECTS: ProjectItem[] = [
         timecode: '00:00:31:06',
         caption: 'Soft-graded daylight cut centered on silhouette and fabric drape.',
         theme: 'fashion-2',
-        imageSrc: '/assets/aistudio/fashion_2_a2a35c00.jpg',
+        imageSrc: asset('assets/aistudio/fashion_2_a2a35c00.jpg'),
       },
     ],
   },
@@ -372,7 +374,7 @@ export const PROJECTS: ProjectItem[] = [
         timecode: '00:01:14:22',
         caption: 'Directional shadow study, anamorphic horizon framing, and Arabic title lockup.',
         theme: 'cinematic',
-        imageSrc: '/assets/aistudio/cinematic_2de2ab1c.jpg',
+        imageSrc: asset('assets/aistudio/cinematic_2de2ab1c.jpg'),
       },
     ],
   },
